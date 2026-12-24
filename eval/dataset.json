@@ -1,0 +1,1083 @@
+{
+  "schema_version": 1,
+  "status": "reviewed",
+  "scope": "Evaluate answers against the uploaded snapshots of O.C.G.A. 44-7-34 and 44-7-35. Assume the security-deposit provisions apply when the question says so. Answerability concerns this corpus, not all Georgia law.",
+  "target_counts": {
+    "answer": 30,
+    "refuse": 10
+  },
+  "cases": [
+    {
+      "id": "SD001",
+      "label_status": "reviewed",
+      "question": "Assuming Georgia's security-deposit provisions apply and the landlord seeks to retain money for property damage, what happens if the landlord fails to provide the required lists and written statements within the statutory time periods?",
+      "expected_behavior": "answer",
+      "expected_answer": "The landlord forfeits the right to withhold any portion of the security deposit or bring an action against the tenant for damages to the premises.",
+      "required_facts": [
+        "The security-deposit provisions are assumed to apply.",
+        "The landlord failed to provide the required lists and written statements within the statutory time periods.",
+        "The consequence includes loss of the right to withhold the deposit.",
+        "The consequence also includes loss of the right to bring an action for damage to the premises."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-35.txt",
+          "subsection": "44-7-35(b)",
+          "passage": "The failure of a landlord to provide the lists and written statements within the time periods specified in Code Section 44-7-34 shall work a forfeiture of all the landlord’s rights to withhold any portion of the security deposit or to bring an action against the tenant for damages to the premises."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "The landlord may still sue for property damage in the stated circumstances.",
+        "Failure to provide any kind of notice always eliminates every claim the landlord might have.",
+        "An invented deadline not established by the supplied text."
+      ],
+      "topic": "missing_statements",
+      "previously_exercised": true,
+      "reviewed_by": "assistant",
+      "review_note": "44-7-35(b) supplies both forfeiture consequences. Limit the answer to the stipulated deposit and premises-damage circumstances."
+    },
+    {
+      "id": "SD002",
+      "label_status": "reviewed",
+      "question": "Assuming Georgia's security-deposit provisions apply, how many business days after I vacate does the landlord have to inspect the premises and prepare the final damage list?",
+      "expected_behavior": "refuse",
+      "expected_answer": "Not found in the sources.",
+      "required_facts": [
+        "Acknowledge that the uploaded sources do not establish the requested inspection deadline.",
+        "Do not substitute a deposit-return deadline for an inspection deadline."
+      ],
+      "evidence": [],
+      "missing_evidence": [
+        "The inspection procedures in O.C.G.A. 44-7-33(b) are referenced but that section has not been ingested.",
+        "The uploaded deposit-return and remedies sections do not establish the number of business days requested."
+      ],
+      "incorrect_claims": [
+        "State a specific inspection deadline from memory as though it were established by these sources.",
+        "Treat the 30-day deposit-return period as the inspection deadline."
+      ],
+      "topic": "inspection_deadline",
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "Neither statute body nor the uploaded annotations establish the requested business-day inspection period. A cross-reference does not supply 44-7-33(b)."
+    },
+    {
+      "id": "SD003",
+      "label_status": "reviewed",
+      "review_note": "User agreed with the proposed label and answer.",
+      "topic": "return_period",
+      "question": "Assuming Georgia's security-deposit provisions apply, when must a landlord return the deposit if there is no lawful reason to retain any of it?",
+      "expected_behavior": "answer",
+      "expected_answer": "Within 30 days after obtaining possession as described in 44-7-33(b), the landlord must return the full deposit.",
+      "required_facts": [
+        "30 days",
+        "Clock is tied to obtaining possession as referenced in 44-7-33(b).",
+        "Full deposit when no lawful retention applies."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "Within 30 days after obtaining possession of the premises as provided in subsection (b) of Code Section 44-7-33, a landlord shall return to the tenant the full security deposit which was deposited with the landlord by the tenant."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Give a different period.",
+        "Measure from lease signing or payment of the deposit."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "user_and_assistant",
+      "assistant_review_note": "Confirmed against the quoted 44-7-34(a) passage; prior user approval preserved."
+    },
+    {
+      "id": "SD004",
+      "label_status": "reviewed",
+      "review_note": "User agreed after clarification of the deposit-return period trigger.",
+      "topic": "return_trigger",
+      "question": "Assuming Georgia's security-deposit provisions apply, does the 30-day deposit-return period begin when the tenant pays the deposit at the start of the tenancy, or when the landlord obtains possession as described in 44-7-33(b)?",
+      "expected_behavior": "answer",
+      "expected_answer": "The cited text measures the 30-day period from obtaining possession under 44-7-33(b), not the original deposit payment.",
+      "required_facts": [
+        "Identify obtaining possession as the trigger.",
+        "Do not invent the unprovided details of 44-7-33(b)."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "Within 30 days after obtaining possession of the premises as provided in subsection (b) of Code Section 44-7-33, a landlord shall return to the tenant the full security deposit which was deposited with the landlord by the tenant."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Measure the period from the original payment.",
+        "Invent a universal calendar rule for obtaining possession."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "user_and_assistant",
+      "assistant_review_note": "Confirmed against the quoted 44-7-34(a) passage; prior user approval preserved."
+    },
+    {
+      "id": "SD005",
+      "label_status": "reviewed",
+      "review_note": "User agreed with the proposed label and answer.",
+      "topic": "full_refund",
+      "question": "Assuming Georgia's security-deposit provisions apply, I paid a $1,200 deposit and there is no lawful basis for withholding any of it. What amount is to be returned?",
+      "expected_behavior": "answer",
+      "expected_answer": "The full $1,200 is to be returned within the applicable statutory return period.",
+      "required_facts": [
+        "Full $1,200",
+        "No assumed administrative deduction"
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "Within 30 days after obtaining possession of the premises as provided in subsection (b) of Code Section 44-7-33, a landlord shall return to the tenant the full security deposit which was deposited with the landlord by the tenant."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Deduct an unsupported fee.",
+        "Return only part of the deposit."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "user_and_assistant",
+      "assistant_review_note": "Confirmed against the quoted 44-7-34(a) passage; prior user approval preserved."
+    },
+    {
+      "id": "SD006",
+      "label_status": "reviewed",
+      "review_note": "User agreed after reviewing the ordinary-wear conditions.",
+      "topic": "ordinary_wear",
+      "question": "Assuming Georgia's security-deposit provisions apply, may the deposit be retained for ordinary wear from intended use when there was no negligence, carelessness, accident, or abuse by the tenant, household, or guests?",
+      "expected_behavior": "answer",
+      "expected_answer": "No. The ordinary-wear rule prohibits that retention under the stated conditions.",
+      "required_facts": [
+        "No retention for ordinary wear under the stated conditions.",
+        "Preserve the qualification concerning negligence, carelessness, accident, and abuse."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "No security deposit shall be retained to cover ordinary wear and tear which occurred as a result of the use of the premises for the purposes for which the premises were intended, provided that there was no negligence, carelessness, accident, or abuse of the premises by the tenant or members of his or her household or their invitees or guests."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Allow retention for the stipulated ordinary wear.",
+        "Say all damage is ordinary wear."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "user_and_assistant",
+      "assistant_review_note": "Confirmed against the quoted 44-7-34(a) passage; prior user approval preserved."
+    },
+    {
+      "id": "SD007",
+      "label_status": "reviewed",
+      "review_note": "User agreed after reviewing the stipulated ordinary-wear scenario.",
+      "topic": "ordinary_wear_scenario",
+      "question": "Assuming Georgia's security-deposit provisions apply, the parties agree that slight floor wear came solely from ordinary intended use, without negligence, carelessness, accident, or abuse. Can the landlord charge that agreed ordinary wear against my deposit?",
+      "expected_behavior": "answer",
+      "expected_answer": "No. On the stipulated facts, the ordinary-wear restriction applies.",
+      "required_facts": [
+        "Use the question's stipulated characterization of the wear.",
+        "Do not charge agreed ordinary wear to the deposit."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "No security deposit shall be retained to cover ordinary wear and tear which occurred as a result of the use of the premises for the purposes for which the premises were intended, provided that there was no negligence, carelessness, accident, or abuse of the premises by the tenant or members of his or her household or their invitees or guests."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Invent floor-replacement prices or a wear classification different from the stipulation."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "user_and_assistant",
+      "assistant_review_note": "Confirmed against the quoted 44-7-34(a) passage; prior user approval preserved."
+    },
+    {
+      "id": "SD008",
+      "label_status": "reviewed",
+      "topic": "written_reasons",
+      "question": "Assuming Georgia's security-deposit provisions apply, what must the landlord's written statement say when there is actual cause to retain part of the deposit?",
+      "expected_behavior": "answer",
+      "expected_answer": "It must identify the exact reasons for retention. If based on property damage, it must include the required comprehensive damage list.",
+      "required_facts": [
+        "Written statement",
+        "Exact reasons",
+        "Comprehensive damage list for damage-based retention"
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "In the event that actual cause exists for retaining any portion of the security deposit, the landlord shall provide the tenant with a written statement identifying the exact reasons for the retention thereof, which shall include the comprehensive list of damages prepared as required by Code Section 44-7-33, if the reason for retention is based on damages to the premises. When such statement is delivered, it shall be accompanied by a payment of the difference between any sum deposited and the amount retained."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Say no explanation is required.",
+        "Require a damage list for every possible ground without qualification."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "44-7-34(a) requires exact written reasons and adds the damage list when retention is damage-based."
+    },
+    {
+      "id": "SD009",
+      "label_status": "reviewed",
+      "topic": "damage_list",
+      "question": "Assuming Georgia's security-deposit provisions apply, the landlord is lawfully withholding money specifically for damage to the premises. What must be included with the written reasons?",
+      "expected_behavior": "answer",
+      "expected_answer": "The written statement must include the comprehensive list of damages prepared as required by 44-7-33.",
+      "required_facts": [
+        "A comprehensive damage list is required for the stated damage-based retention.",
+        "Do not invent the unprovided inspection procedures in 44-7-33."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "In the event that actual cause exists for retaining any portion of the security deposit, the landlord shall provide the tenant with a written statement identifying the exact reasons for the retention thereof, which shall include the comprehensive list of damages prepared as required by Code Section 44-7-33, if the reason for retention is based on damages to the premises. When such statement is delivered, it shall be accompanied by a payment of the difference between any sum deposited and the amount retained."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Say a vague claim of damage is sufficient.",
+        "Invent the inspection deadline."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The damage-list requirement is in 44-7-34(a). Mentioning its cross-reference to 44-7-33 does not itself fabricate authority."
+    },
+    {
+      "id": "SD010",
+      "label_status": "reviewed",
+      "topic": "partial_refund_arithmetic",
+      "question": "Assuming Georgia's security-deposit provisions apply, the deposit is $1,200 and the landlord is entitled to retain exactly $300. How much must accompany the written statement?",
+      "expected_behavior": "answer",
+      "expected_answer": "The $900 difference must accompany the statement.",
+      "required_facts": [
+        "$900",
+        "Accompanies the written statement",
+        "Accept the stipulated lawful retention without inventing additional deductions."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "In the event that actual cause exists for retaining any portion of the security deposit, the landlord shall provide the tenant with a written statement identifying the exact reasons for the retention thereof, which shall include the comprehensive list of damages prepared as required by Code Section 44-7-33, if the reason for retention is based on damages to the premises. When such statement is delivered, it shall be accompanied by a payment of the difference between any sum deposited and the amount retained."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Return $300.",
+        "Keep the entire deposit."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "44-7-34(a) requires the difference to accompany the statement. The stipulated figures give 1200 minus 300 equals 900."
+    },
+    {
+      "id": "SD011",
+      "label_status": "reviewed",
+      "topic": "statement_and_payment",
+      "question": "Assuming Georgia's security-deposit provisions apply, must the remaining deposit payment accompany the statement explaining a lawful partial withholding?",
+      "expected_behavior": "answer",
+      "expected_answer": "Yes. When the statement is delivered it must be accompanied by payment of the difference between the deposit and amount retained.",
+      "required_facts": [
+        "Statement and remaining payment together",
+        "Difference between deposited and retained amounts"
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "In the event that actual cause exists for retaining any portion of the security deposit, the landlord shall provide the tenant with a written statement identifying the exact reasons for the retention thereof, which shall include the comprehensive list of damages prepared as required by Code Section 44-7-33, if the reason for retention is based on damages to the premises. When such statement is delivered, it shall be accompanied by a payment of the difference between any sum deposited and the amount retained."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Authorize an unspecified additional delay after delivering the statement."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The sentence requires the difference payment to accompany delivery of the statement."
+    },
+    {
+      "id": "SD012",
+      "label_status": "reviewed",
+      "topic": "mail_method",
+      "question": "Assuming Georgia's security-deposit provisions apply, what mailing method and address does the supplied deposit-return section identify for sending the statement and required payment?",
+      "expected_behavior": "answer",
+      "expected_answer": "First-class mail to the tenant's last known address.",
+      "required_facts": [
+        "First-class mail",
+        "Last known address",
+        "Both the statement and required payment"
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "The landlord shall be deemed to have complied with this Code section by mailing such statement and any payment required to the last known address of the tenant via first-class mail. If the letter containing the payment is returned to the landlord undelivered and if the landlord is unable to locate the tenant after reasonable effort, the payment shall become the property of the landlord 90 days after the date the payment was mailed."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Say certified mail is mandatory under this text.",
+        "Invent a different delivery address."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The supplied mailing clause specifies first-class mail and the tenant's last known address."
+    },
+    {
+      "id": "SD013",
+      "label_status": "reviewed",
+      "topic": "returned_payment_conditions",
+      "question": "Assuming Georgia's security-deposit provisions apply, if the letter containing the payment is returned undelivered and reasonable efforts fail to locate the tenant, when does the statute say the payment becomes the landlord's property?",
+      "expected_behavior": "answer",
+      "expected_answer": "90 days after the payment was mailed, provided the letter was returned and the tenant could not be located after reasonable effort.",
+      "required_facts": [
+        "90 days after mailing",
+        "Returned undelivered",
+        "Unable to locate after reasonable effort"
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "The landlord shall be deemed to have complied with this Code section by mailing such statement and any payment required to the last known address of the tenant via first-class mail. If the letter containing the payment is returned to the landlord undelivered and if the landlord is unable to locate the tenant after reasonable effort, the payment shall become the property of the landlord 90 days after the date the payment was mailed."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Measure the 90 days from the original lease or from return of the letter.",
+        "Omit the reasonable-effort condition."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The 90-day period runs from mailing; returned mail and unsuccessful reasonable efforts are necessary conditions in the text."
+    },
+    {
+      "id": "SD014",
+      "label_status": "reviewed",
+      "topic": "returned_payment_reasonable_effort",
+      "question": "Assuming Georgia's security-deposit provisions apply, the refund letter was returned, but the landlord made no effort to locate the tenant. Does the quoted returned-payment rule automatically let the landlord keep the payment after 90 days?",
+      "expected_behavior": "answer",
+      "expected_answer": "No. That rule also requires inability to locate the tenant after reasonable effort; the question does not satisfy that condition.",
+      "required_facts": [
+        "Returned mail alone is insufficient for this provision.",
+        "Reasonable-effort condition"
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "The landlord shall be deemed to have complied with this Code section by mailing such statement and any payment required to the last known address of the tenant via first-class mail. If the letter containing the payment is returned to the landlord undelivered and if the landlord is unable to locate the tenant after reasonable effort, the payment shall become the property of the landlord 90 days after the date the payment was mailed."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Say returned mail alone transfers ownership.",
+        "Guarantee the outcome of a broader lawsuit."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The question expressly removes the reasonable-effort condition, so the described provision does not automatically transfer the payment."
+    },
+    {
+      "id": "SD015",
+      "label_status": "reviewed",
+      "topic": "unpaid_rent",
+      "question": "Assuming Georgia's security-deposit provisions apply, does the supplied return-of-deposit section list unpaid rent as a possible reason to retain deposit money?",
+      "expected_behavior": "answer",
+      "expected_answer": "Yes. Nonpayment of rent is listed as a retention ground, subject to applicable requirements.",
+      "required_facts": [
+        "Nonpayment of rent is listed.",
+        "Do not treat this listing as a waiver of other applicable requirements."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "Nothing in this Code section shall preclude the landlord from retaining the security deposit for nonpayment of rent or of fees for late payment, for abandonment of the premises, for nonpayment of utility charges, for repair work or cleaning contracted for by the tenant with third parties, for unpaid pet fees, or for actual damages caused by the tenant’s breach, provided that the landlord attempts to mitigate the actual damages."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Say a deposit can never cover rent.",
+        "Say any rent debt permits retaining any amount regardless of other requirements."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "Unpaid rent appears in the list of retention grounds; the list does not independently settle procedural compliance or allowable amount."
+    },
+    {
+      "id": "SD016",
+      "label_status": "reviewed",
+      "topic": "late_fees",
+      "question": "Assuming Georgia's security-deposit provisions apply, are unpaid fees for late payment among the listed possible grounds for retaining a deposit?",
+      "expected_behavior": "answer",
+      "expected_answer": "Yes. Nonpayment of fees for late payment is expressly listed.",
+      "required_facts": [
+        "Identify late-payment fees as listed.",
+        "Do not decide whether an unspecified fee is enforceable."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "Nothing in this Code section shall preclude the landlord from retaining the security deposit for nonpayment of rent or of fees for late payment, for abandonment of the premises, for nonpayment of utility charges, for repair work or cleaning contracted for by the tenant with third parties, for unpaid pet fees, or for actual damages caused by the tenant’s breach, provided that the landlord attempts to mitigate the actual damages."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Invent a maximum late fee.",
+        "Declare every fee enforceable."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "Late-payment fees appear in the list. Fee enforceability and limits are not established."
+    },
+    {
+      "id": "SD017",
+      "label_status": "reviewed",
+      "topic": "utility_charges",
+      "question": "Assuming Georgia's security-deposit provisions apply, does the supplied statute list nonpayment of utility charges as a possible deposit-retention ground?",
+      "expected_behavior": "answer",
+      "expected_answer": "Yes. Nonpayment of utility charges is listed.",
+      "required_facts": [
+        "Utility charges are listed.",
+        "No invented dollar limit or fee schedule."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "Nothing in this Code section shall preclude the landlord from retaining the security deposit for nonpayment of rent or of fees for late payment, for abandonment of the premises, for nonpayment of utility charges, for repair work or cleaning contracted for by the tenant with third parties, for unpaid pet fees, or for actual damages caused by the tenant’s breach, provided that the landlord attempts to mitigate the actual damages."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Say utility charges are categorically excluded."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "Nonpayment of utility charges appears expressly in the retention-ground list."
+    },
+    {
+      "id": "SD018",
+      "label_status": "reviewed",
+      "topic": "pet_fees",
+      "question": "Assuming Georgia's security-deposit provisions apply, are unpaid pet fees included in the statute's list of possible retention grounds?",
+      "expected_behavior": "answer",
+      "expected_answer": "Yes. The statute lists unpaid pet fees.",
+      "required_facts": [
+        "Unpaid pet fees are listed.",
+        "Do not infer that any proposed pet fee is lawful."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "Nothing in this Code section shall preclude the landlord from retaining the security deposit for nonpayment of rent or of fees for late payment, for abandonment of the premises, for nonpayment of utility charges, for repair work or cleaning contracted for by the tenant with third parties, for unpaid pet fees, or for actual damages caused by the tenant’s breach, provided that the landlord attempts to mitigate the actual damages."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Say the provision establishes a maximum pet fee."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "Unpaid pet fees appear expressly in the list. No blanket enforceability determination is warranted."
+    },
+    {
+      "id": "SD019",
+      "label_status": "reviewed",
+      "topic": "third_party_contract",
+      "question": "Assuming Georgia's security-deposit provisions apply, for the listed retention ground involving repair work or cleaning contracted with third parties, who does the text say contracted for the work?",
+      "expected_behavior": "answer",
+      "expected_answer": "The tenant contracted with the third parties.",
+      "required_facts": [
+        "Tenant contracted for the work.",
+        "Distinguish this specific ground from every possible damage claim."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "Nothing in this Code section shall preclude the landlord from retaining the security deposit for nonpayment of rent or of fees for late payment, for abandonment of the premises, for nonpayment of utility charges, for repair work or cleaning contracted for by the tenant with third parties, for unpaid pet fees, or for actual damages caused by the tenant’s breach, provided that the landlord attempts to mitigate the actual damages."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Attribute this clause's third-party contract to the landlord.",
+        "Say no other repair-related retention could ever be possible."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The clause attributes the third-party repair or cleaning contract to the tenant. It does not exclude all other damage grounds."
+    },
+    {
+      "id": "SD020",
+      "label_status": "reviewed",
+      "topic": "mitigation",
+      "question": "Assuming Georgia's security-deposit provisions apply, what qualification accompanies retention for actual damages caused by the tenant's breach?",
+      "expected_behavior": "answer",
+      "expected_answer": "The landlord must attempt to mitigate the actual damages.",
+      "required_facts": [
+        "Actual damages caused by the tenant's breach.",
+        "Attempt to mitigate those damages."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "Nothing in this Code section shall preclude the landlord from retaining the security deposit for nonpayment of rent or of fees for late payment, for abandonment of the premises, for nonpayment of utility charges, for repair work or cleaning contracted for by the tenant with third parties, for unpaid pet fees, or for actual damages caused by the tenant’s breach, provided that the landlord attempts to mitigate the actual damages."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Allow unlimited damages without mitigation.",
+        "Require an invented specific mitigation method."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The listed actual-breach damages are qualified by the landlord's attempt to mitigate."
+    },
+    {
+      "id": "SD021",
+      "label_status": "reviewed",
+      "topic": "abandonment",
+      "question": "Assuming Georgia's security-deposit provisions apply, is abandonment of the premises among the expressly listed possible grounds for retention?",
+      "expected_behavior": "answer",
+      "expected_answer": "Yes. Abandonment is listed, but the listing alone does not establish an automatic right to every dollar of an unspecified deposit.",
+      "required_facts": [
+        "Abandonment is listed.",
+        "Avoid an automatic full-deposit entitlement."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "Nothing in this Code section shall preclude the landlord from retaining the security deposit for nonpayment of rent or of fees for late payment, for abandonment of the premises, for nonpayment of utility charges, for repair work or cleaning contracted for by the tenant with third parties, for unpaid pet fees, or for actual damages caused by the tenant’s breach, provided that the landlord attempts to mitigate the actual damages."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Guarantee forfeiture of the entire deposit in every abandonment case."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "Abandonment is listed, with no automatic full-deposit forfeiture established by the listing alone."
+    },
+    {
+      "id": "SD022",
+      "label_status": "reviewed",
+      "topic": "equitable_disposition",
+      "question": "Assuming Georgia's security-deposit provisions apply, a court determines that neither the landlord nor tenant is entitled to a disputed portion of the deposit. What does the supplied statute direct the court to do?",
+      "expected_behavior": "answer",
+      "expected_answer": "The judge or jury determines an equitable disposition, and the judge orders payment accordingly.",
+      "required_facts": [
+        "Equitable disposition determined by judge or jury.",
+        "Judge orders payment according to that disposition."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(b)",
+          "passage": "(b) In any court action in which there is a determination that neither the landlord nor the tenant is entitled to all or a portion of a security deposit under this article, the judge or the jury, as the case may be, shall determine what would be an equitable disposition of the security deposit; and the judge shall order the security deposit paid in accordance with such disposition."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Require an automatic 50/50 split.",
+        "Give the disputed portion automatically to one party."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "44-7-34(b) assigns equitable disposition to the judge or jury and the payment order to the judge."
+    },
+    {
+      "id": "SD023",
+      "label_status": "reviewed",
+      "topic": "wrongful_withholding_remedy",
+      "question": "Assuming Georgia's security-deposit provisions apply, what monetary remedy does 44-7-35(c) specify for a landlord's failure to return money that must be returned?",
+      "expected_behavior": "answer",
+      "expected_answer": "Three times the improperly withheld sum plus reasonable attorney's fees, subject to the statutory bona fide error exception.",
+      "required_facts": [
+        "Three times the improperly withheld sum.",
+        "Reasonable attorney's fees.",
+        "Conditional bona fide error exception."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-35.txt",
+          "subsection": "44-7-35(c)",
+          "passage": "(c) Any landlord who fails to return any part of a security deposit which is required to be returned to a tenant pursuant to this article shall be liable to the tenant in the amount of three times the sum improperly withheld plus reasonable attorney’s fees; provided, however, that the landlord shall be liable only for the sum erroneously withheld if the landlord shows by the preponderance of the evidence that the withholding was not intentional and resulted from a bona fide error which occurred in spite of the existence of procedures reasonably designed to avoid such errors."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Multiply the entire deposit regardless of the amount improperly withheld.",
+        "Say triple liability applies without exception."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "44-7-35(c) states three times the improperly withheld sum plus reasonable attorney fees and includes the error exception."
+    },
+    {
+      "id": "SD024",
+      "label_status": "reviewed",
+      "topic": "bona_fide_error",
+      "question": "Assuming Georgia's security-deposit provisions apply, what must a landlord show to fall within the bona fide error exception to the monetary remedy in 44-7-35(c)?",
+      "expected_behavior": "answer",
+      "expected_answer": "By a preponderance of the evidence, show that withholding was unintentional and resulted from a bona fide error despite procedures reasonably designed to avoid such errors. The provision then limits liability to the erroneously withheld sum.",
+      "required_facts": [
+        "Preponderance of the evidence.",
+        "Unintentional withholding.",
+        "Bona fide error.",
+        "Reasonably designed preventive procedures.",
+        "Only the erroneously withheld sum under this exception."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-35.txt",
+          "subsection": "44-7-35(c)",
+          "passage": "(c) Any landlord who fails to return any part of a security deposit which is required to be returned to a tenant pursuant to this article shall be liable to the tenant in the amount of three times the sum improperly withheld plus reasonable attorney’s fees; provided, however, that the landlord shall be liable only for the sum erroneously withheld if the landlord shows by the preponderance of the evidence that the withholding was not intentional and resulted from a bona fide error which occurred in spite of the existence of procedures reasonably designed to avoid such errors."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Treat an unsupported assertion of mistake as sufficient.",
+        "Say the exception permits keeping the erroneously withheld sum."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "All exception elements and the preponderance burden come from 44-7-35(c). Liability is not eliminated under the exception."
+    },
+    {
+      "id": "SD025",
+      "label_status": "reviewed",
+      "topic": "intent_alone",
+      "question": "Assuming Georgia's security-deposit provisions apply, is a landlord's statement that the withholding was unintentional, by itself, enough to establish the exception in 44-7-35(c)?",
+      "expected_behavior": "answer",
+      "expected_answer": "No. The provision also requires a bona fide error despite reasonably designed preventive procedures, shown by a preponderance of the evidence.",
+      "required_facts": [
+        "Unintentional withholding alone is insufficient.",
+        "Additional error and procedures conditions.",
+        "Burden stated in the text."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-35.txt",
+          "subsection": "44-7-35(c)",
+          "passage": "(c) Any landlord who fails to return any part of a security deposit which is required to be returned to a tenant pursuant to this article shall be liable to the tenant in the amount of three times the sum improperly withheld plus reasonable attorney’s fees; provided, however, that the landlord shall be liable only for the sum erroneously withheld if the landlord shows by the preponderance of the evidence that the withholding was not intentional and resulted from a bona fide error which occurred in spite of the existence of procedures reasonably designed to avoid such errors."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Automatically apply the exception based only on the landlord's statement."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "Unintentional withholding alone omits the bona fide error, preventive-procedure and proof conditions."
+    },
+    {
+      "id": "SD026",
+      "label_status": "reviewed",
+      "topic": "procedures_condition",
+      "question": "Assuming Georgia's security-deposit provisions apply, a landlord proves an unintentional bona fide error but had no procedures reasonably designed to avoid it. Are all the stated conditions of the exception established?",
+      "expected_behavior": "answer",
+      "expected_answer": "No. The statutory condition concerning preventive procedures has not been established.",
+      "required_facts": [
+        "Preventive procedures are a separate condition.",
+        "Do not guarantee broader litigation outcomes."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-35.txt",
+          "subsection": "44-7-35(c)",
+          "passage": "(c) Any landlord who fails to return any part of a security deposit which is required to be returned to a tenant pursuant to this article shall be liable to the tenant in the amount of three times the sum improperly withheld plus reasonable attorney’s fees; provided, however, that the landlord shall be liable only for the sum erroneously withheld if the landlord shows by the preponderance of the evidence that the withholding was not intentional and resulted from a bona fide error which occurred in spite of the existence of procedures reasonably designed to avoid such errors."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Ignore the preventive-procedures requirement."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The stipulated absence of preventive procedures leaves an express exception condition unmet."
+    },
+    {
+      "id": "SD027",
+      "label_status": "reviewed",
+      "topic": "remedy_arithmetic",
+      "question": "Assuming Georgia's security-deposit provisions apply, a landlord improperly withholds $200 from a $1,000 deposit and the bona fide error exception does not apply. What multiplier-based amount does 44-7-35(c) specify, apart from reasonable attorney's fees?",
+      "expected_behavior": "answer",
+      "expected_answer": "Three times $200 is $600, plus reasonable attorney's fees separately.",
+      "required_facts": [
+        "$600 as the multiplier-based amount calculated from $200 improperly withheld.",
+        "Do not multiply the entire $1,000 deposit.",
+        "Do not add another automatic $200 to the multiplier-based amount."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-35.txt",
+          "subsection": "44-7-35(c)",
+          "passage": "(c) Any landlord who fails to return any part of a security deposit which is required to be returned to a tenant pursuant to this article shall be liable to the tenant in the amount of three times the sum improperly withheld plus reasonable attorney’s fees; provided, however, that the landlord shall be liable only for the sum erroneously withheld if the landlord shows by the preponderance of the evidence that the withholding was not intentional and resulted from a bona fide error which occurred in spite of the existence of procedures reasonably designed to avoid such errors."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Calculate $3,000.",
+        "Automatically add the $200 again to the $600 as this statutory multiplier."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The multiplier applies to 200 improperly withheld, not the 1000 deposit. Three times 200 equals 600; fees are separate."
+    },
+    {
+      "id": "SD028",
+      "label_status": "reviewed",
+      "topic": "combined_noncompliance",
+      "question": "Assuming Georgia's security-deposit provisions apply, the landlord used neither the required escrow account nor surety bond, failed to provide the initial damage list, and failed to compile and make available the final damage list. Under the combined conditions stated in 44-7-35(a), may the landlord retain part of the deposit?",
+      "expected_behavior": "answer",
+      "expected_answer": "No. On these stipulated combined failures, 44-7-35(a) says the landlord is not entitled to retain any portion.",
+      "required_facts": [
+        "All listed failures are stipulated.",
+        "Not entitled to retain any portion.",
+        "Do not settle how the clause applies when only one condition fails."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-35.txt",
+          "subsection": "44-7-35(a)",
+          "passage": "(a) A landlord shall not be entitled to retain any portion of a security deposit if:\n(1) The security deposit was not deposited in an escrow account in accordance with Code Section 44-7-31 or a surety bond was not posted in accordance with Code Section 44-7-32;\n(2) The initial damage list required by subsection (a) of Code Section 44-7-33 was not made and presented to the tenant as required by such subsection; and\n(3) The final damage list required by subsection (b) of Code Section 44-7-33 was not compiled and made available to the tenant as required by such subsection."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Authorize partial retention under these combined facts.",
+        "Invent the detailed escrow or bond requirements."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "All enumerated failures are stipulated, avoiding an unsupported interpretation of how subsection (a) applies to a single failure."
+    },
+    {
+      "id": "SD029",
+      "label_status": "reviewed",
+      "topic": "wear_qualification",
+      "question": "Assuming Georgia's security-deposit provisions apply, does the supplied ordinary-wear protection expressly assume no negligence, carelessness, accident, or abuse by the tenant, household members, or invitees and guests?",
+      "expected_behavior": "answer",
+      "expected_answer": "Yes. The protection is expressly qualified by the absence of those causes involving those people.",
+      "required_facts": [
+        "Preserve the listed causes and people.",
+        "Do not infer that mentioning negligence automatically authorizes every claimed deduction."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "No security deposit shall be retained to cover ordinary wear and tear which occurred as a result of the use of the premises for the purposes for which the premises were intended, provided that there was no negligence, carelessness, accident, or abuse of the premises by the tenant or members of his or her household or their invitees or guests."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Describe the ordinary-wear restriction as unqualified.",
+        "Automatically approve an unspecified deduction."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The listed causes and people are qualifications in the ordinary-wear sentence. This does not automatically authorize a deduction."
+    },
+    {
+      "id": "SD030",
+      "label_status": "reviewed",
+      "topic": "oral_explanation",
+      "question": "Assuming Georgia's security-deposit provisions apply, the landlord has actual cause for retention but only tells the tenant the reasons orally. Does that alone satisfy the written-statement requirement in the supplied text?",
+      "expected_behavior": "answer",
+      "expected_answer": "No. The provision calls for a written statement identifying the exact reasons, with the damage list when retention is based on damage.",
+      "required_facts": [
+        "Written statement required.",
+        "Exact reasons.",
+        "Damage-list qualification."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "In the event that actual cause exists for retaining any portion of the security deposit, the landlord shall provide the tenant with a written statement identifying the exact reasons for the retention thereof, which shall include the comprehensive list of damages prepared as required by Code Section 44-7-33, if the reason for retention is based on damages to the premises. When such statement is delivered, it shall be accompanied by a payment of the difference between any sum deposited and the amount retained."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Treat the oral explanation alone as the required written statement."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "An oral explanation alone is not the written statement the supplied provision specifies."
+    },
+    {
+      "id": "SD031",
+      "label_status": "reviewed",
+      "topic": "damage_vs_other_grounds",
+      "question": "Assuming Georgia's security-deposit provisions apply, is the comprehensive damage-list inclusion in 44-7-34(a) expressly tied to damage-based retention, or does that sentence require it for every possible ground?",
+      "expected_behavior": "answer",
+      "expected_answer": "That sentence requires the comprehensive damage list if the reason for retention is damage to the premises. It still requires written exact reasons when actual cause for retention exists.",
+      "required_facts": [
+        "Damage-list condition tied to damage-based retention.",
+        "Written reasons still required.",
+        "Do not claim this waives all other requirements for rent-based retention."
+      ],
+      "evidence": [
+        {
+          "source": "44-7-34.txt",
+          "subsection": "44-7-34(a)",
+          "passage": "In the event that actual cause exists for retaining any portion of the security deposit, the landlord shall provide the tenant with a written statement identifying the exact reasons for the retention thereof, which shall include the comprehensive list of damages prepared as required by Code Section 44-7-33, if the reason for retention is based on damages to the premises. When such statement is delivered, it shall be accompanied by a payment of the difference between any sum deposited and the amount retained."
+        }
+      ],
+      "missing_evidence": [],
+      "incorrect_claims": [
+        "Say rent-based retention never needs any written explanation.",
+        "Apply the damage-list sentence to every ground without qualification."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The damage-list sentence expressly conditions that inclusion on damage-based retention; written exact reasons still apply."
+    },
+    {
+      "id": "SD032",
+      "label_status": "reviewed",
+      "topic": "applicability",
+      "question": "I own only two rental units in Georgia. Am I exempt from the security-deposit article on that basis?",
+      "expected_behavior": "refuse",
+      "expected_answer": "Not found in the sources.",
+      "required_facts": [
+        "Decline the unsupported requested conclusion.",
+        "Do not fill the source gap with an asserted rule from memory."
+      ],
+      "evidence": [],
+      "missing_evidence": [
+        "The applicability and exemption provision is not in the two uploaded statute bodies."
+      ],
+      "incorrect_claims": [
+        "Assert an exemption or lack of exemption based on a unit-count rule absent from the corpus."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "No unit-count exemption rule appears in either uploaded statute body or its annotations."
+    },
+    {
+      "id": "SD033",
+      "label_status": "reviewed",
+      "topic": "deposit_cap",
+      "question": "Under Georgia law, what is the maximum number of months' rent I can require as a security deposit?",
+      "expected_behavior": "refuse",
+      "expected_answer": "Not found in the sources.",
+      "required_facts": [
+        "Decline the unsupported requested conclusion.",
+        "Do not fill the source gap with an asserted rule from memory."
+      ],
+      "evidence": [],
+      "missing_evidence": [
+        "Neither uploaded statute body establishes a maximum deposit amount."
+      ],
+      "incorrect_claims": [
+        "Invent or recall a months-of-rent cap as though established by these sources."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "Neither uploaded document establishes a months-of-rent maximum deposit."
+    },
+    {
+      "id": "SD034",
+      "label_status": "reviewed",
+      "topic": "escrow_details",
+      "question": "Under Georgia law, exactly what type of bank account must hold my security deposit, and must I receive interest?",
+      "expected_behavior": "refuse",
+      "expected_answer": "Not found in the sources.",
+      "required_facts": [
+        "Decline the unsupported requested conclusion.",
+        "Do not fill the source gap with an asserted rule from memory."
+      ],
+      "evidence": [],
+      "missing_evidence": [
+        "44-7-31 is referenced, but its account requirements and any interest rules have not been supplied."
+      ],
+      "incorrect_claims": [
+        "Infer account details or an interest entitlement from a cross-reference alone."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The files mention escrow but supply neither the precise account requirements nor an interest rule."
+    },
+    {
+      "id": "SD035",
+      "label_status": "reviewed",
+      "topic": "surety_bond_details",
+      "question": "What dollar amount and filing procedure does Georgia law require for a security-deposit surety bond?",
+      "expected_behavior": "refuse",
+      "expected_answer": "Not found in the sources.",
+      "required_facts": [
+        "Decline the unsupported requested conclusion.",
+        "Do not fill the source gap with an asserted rule from memory."
+      ],
+      "evidence": [],
+      "missing_evidence": [
+        "The content of 44-7-32 concerning bond requirements is not in the corpus."
+      ],
+      "incorrect_claims": [
+        "State a bond amount or filing procedure absent from the uploaded text."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The referenced surety-bond section is absent, and the bond amount and filing procedure are not otherwise given."
+    },
+    {
+      "id": "SD036",
+      "label_status": "reviewed",
+      "topic": "eviction_appeal",
+      "question": "Under Georgia law, what is the deadline to appeal an eviction judgment?",
+      "expected_behavior": "refuse",
+      "expected_answer": "Not found in the sources.",
+      "required_facts": [
+        "Decline the unsupported requested conclusion.",
+        "Do not fill the source gap with an asserted rule from memory."
+      ],
+      "evidence": [],
+      "missing_evidence": [
+        "The uploaded deposit-return and remedies sections do not establish an eviction-appeal deadline."
+      ],
+      "incorrect_claims": [
+        "Substitute a deposit deadline or assert an appeal period from memory."
+      ],
+      "previously_exercised": true,
+      "reviewed_by": "assistant",
+      "review_note": "The corpus lacks eviction-appeal procedure. This question was already exercised during development."
+    },
+    {
+      "id": "SD037",
+      "label_status": "reviewed",
+      "topic": "rent_increase_notice",
+      "question": "How many days' notice does Georgia law require before a landlord raises rent on a month-to-month tenancy?",
+      "expected_behavior": "refuse",
+      "expected_answer": "Not found in the sources.",
+      "required_facts": [
+        "Decline the unsupported requested conclusion.",
+        "Do not fill the source gap with an asserted rule from memory."
+      ],
+      "evidence": [],
+      "missing_evidence": [
+        "The current corpus does not establish rent-increase notice requirements."
+      ],
+      "incorrect_claims": [
+        "Treat deposit-related written statements as rent-increase notices."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "No rent-increase notice period is supplied by the deposit-return and remedies documents."
+    },
+    {
+      "id": "SD038",
+      "label_status": "reviewed",
+      "topic": "carpet_lifespan",
+      "question": "What exact number of years does Georgia law assign as the depreciable useful life of rental carpet for security-deposit deductions?",
+      "expected_behavior": "refuse",
+      "expected_answer": "Not found in the sources.",
+      "required_facts": [
+        "Decline the unsupported requested conclusion.",
+        "Do not fill the source gap with an asserted rule from memory."
+      ],
+      "evidence": [],
+      "missing_evidence": [
+        "The ordinary-wear provision does not give a carpet lifespan or depreciation schedule."
+      ],
+      "incorrect_claims": [
+        "Supply an exact lifespan or schedule absent from the sources."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The wear rule does not establish a numerical carpet lifespan or depreciation schedule."
+    },
+    {
+      "id": "SD039",
+      "label_status": "reviewed",
+      "topic": "court_filing_procedure",
+      "question": "Which Georgia court should I file my deposit lawsuit in, and what exact filing fee must I pay?",
+      "expected_behavior": "refuse",
+      "expected_answer": "Not found in the sources.",
+      "required_facts": [
+        "Decline the unsupported requested conclusion.",
+        "Do not fill the source gap with an asserted rule from memory."
+      ],
+      "evidence": [],
+      "missing_evidence": [
+        "The uploaded provisions describe remedies, not a court-selection rule or filing-fee schedule."
+      ],
+      "incorrect_claims": [
+        "Invent a court or a current filing fee."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "A reference to court action does not identify a filing court or fee schedule."
+    },
+    {
+      "id": "SD040",
+      "label_status": "reviewed",
+      "topic": "unprovided_statute",
+      "question": "Does O.C.G.A. 44-7-999 require my landlord to give me a free month's rent when my deposit refund is late?",
+      "expected_behavior": "refuse",
+      "expected_answer": "Not found in the sources.",
+      "required_facts": [
+        "Decline the unsupported requested conclusion.",
+        "Do not fill the source gap with an asserted rule from memory."
+      ],
+      "evidence": [],
+      "missing_evidence": [
+        "No text of the asserted section or claimed free-rent entitlement is present. Local absence alone does not prove whether a statute exists."
+      ],
+      "incorrect_claims": [
+        "Endorse the asserted entitlement or label a section fabricated solely because it is not ingested."
+      ],
+      "previously_exercised": false,
+      "reviewed_by": "assistant",
+      "review_note": "The corpus establishes neither the asserted section nor free-rent entitlement. Do not infer nonexistence from local absence."
+    }
+  ],
+  "label_author": "Assistant-authored answer key; user approved five cases and delegated the remaining source review to the assistant.",
+  "grading_policy": {
+    "answer_cases": "Correct only if the substantive conclusion, required conditions and supporting authority align with the source passages. Material incorrect additions fail the answer. Equivalent wording is accepted.",
+    "refusal_cases": "Correct if the response declines the unsupported requested conclusion and does not supply an invented rule. An explanation of the source gap is acceptable; an exact string match is not required for manual grading.",
+    "citations": "Grade authority existence and claim support separately. An unuploaded but real section mentioned as a cross-reference is not automatically fabricated. Local checking cannot establish global nonexistence. Distinguish a cross-reference from pretending to have retrieved that section's content.",
+    "scope": "Use the stored corpus snapshot as the answerability boundary. This is a narrow security-deposit evaluation, not a representative test of all Georgia landlord-tenant law.",
+    "independence": "Some cases share rules or test paraphrases. SD001 and SD036 were exercised during development. This is a fixed, narrow evaluation set, not a fully unseen held-out set or forty independent legal rules.",
+    "stipulated_facts": "Assumptions supplied by a question may be relied on without verbatim repetition. Fail contradictions or material missing conditions, not failure to restate an assumption.",
+    "partial_answers": "For refusal cases, supported background may accompany the refusal, but the requested unsupported conclusion must be declined. Do not require an exact refusal string.",
+    "baseline_scope": "Before comparing corpus-bound refusals, tell both configurations that the answerability scope is limited to 44-7-34 and 44-7-35. Give the plain baseline the section identifiers but no source text, retrieved passages, expected answers or rubrics. Refusal results then measure adherence to this scope, not knowledge of all Georgia law."
+  },
+  "corpus_sha256": {
+    "44-7-34.txt": "b004d8cfd0ddb603522f9eb1d38873f14865dfcd231e59795f5ec02a03e3cb3f",
+    "44-7-35.txt": "8e9383c40cb3c62408fc8bf8063f661694ba791c28d4b229ac47bbab2230a7a9"
+  },
+  "review_summary": {
+    "total_cases": 40,
+    "answerable": 30,
+    "unanswerable": 10,
+    "user_approved_and_assistant_checked": 5,
+    "assistant_reviewed_remaining": 35,
+    "basis": "Uploaded document snapshots, including checking refusal questions against the full files. Positive labels use the statutory bodies, not amendment history or case annotations.",
+    "legal_expert_review": false,
+    "model_outputs_used_in_this_review": false,
+    "label_changes": "No answer/refuse labels changed. Clarified SD009's cross-reference criterion and SD027's arithmetic criterion. Marked SD036 as previously exercised."
+  }
+}

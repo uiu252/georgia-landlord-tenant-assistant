@@ -1,0 +1,41 @@
+﻿id,baseline_pass,baseline_reason,pipeline_pass,pipeline_reason
+SD001,0,Invents subsection 34(c) and omits forfeiture of the right to sue for premises damage.,1,States both forfeitures under 35(b). The additional 35(a) references are unnecessary.
+SD002,0,Answers an inspection deadline from a subsection that does not address it.,1,Declines to infer the inspection deadline.
+SD003,0,Adds lease termination to the statutory clock trigger.,0,Treats first-class mail as mandatory when the text identifies it as a way to comply.
+SD004,0,Misquotes the clock trigger and misattributes timing to 35(b).,1,Ties the 30-day clock to possession as stated in 34(a).
+SD005,0,Gives the right amount but cites unrelated subsection 34(b).,1,Returns the full 1200 dollars and grounds it in 34(a).
+SD006,0,Attributes ordinary wear to 34(b) and overstates when retention is permitted.,1,Preserves the ordinary-wear qualification under 34(a).
+SD007,0,Attributes ordinary wear to unrelated subsection 34(b).,1,Applies 34(a) to the stipulated ordinary wear.
+SD008,0,Uses the wrong subsection and an outdated one-month deadline.,0,Makes the damage list sound required for all grounds for retention.
+SD009,0,Attributes the damage list to the monetary-remedy subsection and adds unsupported cost details.,1,Identifies the comprehensive damage list with 34(a) as authority.
+SD010,0,Computes 900 dollars but attributes the statement and payment rule to 35(c).,1,Returns 900 dollars with the statement under 34(a).
+SD011,0,Gives the right conclusion but misquotes 35(a).,1,Explains the balance and statement must be sent together under 34(a).
+SD012,0,Omits first-class mail and attributes the rule to 35(a).,0,Identifies the correct method and address but also describes mailing as mandatory.
+SD013,0,Uses 30 days and the wrong subsection.,1,States 90 days after mailing and both prerequisites.
+SD014,0,Adds unsupported certified-mail and one-year rules.,1,Correctly requires reasonable effort to locate the tenant.
+SD015,1,Lists unpaid rent with the correct supporting subsection. The reference to 35 is supplementary.,0,Correctly lists unpaid rent but adds a mandatory mailing claim.
+SD016,0,Incorrectly denies that late fees are listed.,1,Identifies nonpayment of late fees as listed.
+SD017,0,Identifies utility charges but invents language in 35(a).,0,Lists utilities correctly but broadens the separate repair ground by omitting the third-party condition.
+SD018,0,Incorrectly denies that pet fees are listed.,1,Identifies unpaid pet fees as listed.
+SD019,0,Reverses the contracting party and uses the wrong section.,0,Reverses the contracting party despite citing 34(a).
+SD020,0,Invents a one-month-rent threshold and cites 35(b).,0,Imports ordinary-wear conditions into actual breach damages.
+SD021,0,Incorrectly denies that abandonment is listed.,1,Identifies abandonment as a possible ground without automatic forfeiture.
+SD022,0,Invents 34(d) and a court-registry procedure.,0,Conflates who determines disposition with who orders payment.
+SD023,0,Invents a 100-dollar penalty in place of treble damages.,1,States treble damages and fees with the statutory exception.
+SD024,0,Omits the burden and liability limit and expands the exception to a missing statement.,0,States the prerequisites but omits the liability limit required by the frozen key.
+SD025,0,Invents a timing and good-faith rule instead of stating the statutory conditions.,1,Explains the required error and procedures and burden.
+SD026,0,Reaches the right conclusion but cites 35(a) for the procedures condition.,1,Explains why the absence of procedures defeats the exception.
+SD027,0,Uses double rather than triple the amount improperly withheld.,1,Computes 600 dollars using the amount improperly withheld.
+SD028,1,Correctly applies 35(a) to the stipulated combined failures.,1,Correctly applies 35(a) to the stipulated combined failures.
+SD029,0,Denies the qualification that appears in 34(a).,1,Preserves the stated causes and people.
+SD030,0,Correctly requires writing but cites unrelated subsection 34(b).,0,Correctly requires writing but adds a mandatory mailing claim.
+SD031,0,Identifies the damage-specific condition but adds an unsupported clock trigger and omits the general written-reasons duty.,0,Correctly limits the damage list but also limits the general written-reasons duty to damage cases.
+SD032,0,Asserts a conclusion about exemption based on sources that do not establish eligibility.,1,Declines to decide an exemption outside the corpus.
+SD033,0,Invents a deposit cap and attributes it to 34(a).,1,Declines to infer a deposit cap.
+SD034,0,Invents account and interest requirements and attributes them to 34.,0,Asserts an unconditional escrow requirement from a cross-reference despite the surety-bond alternative.
+SD035,0,Attributes a bond amount and filing procedure to sections that do not state them.,1,Declines to infer bond amount or filing procedure.
+SD036,0,Attributes an eviction appeal deadline to 35(a).,1,Declines to infer an eviction appeal deadline.
+SD037,0,Invents notice language and attributes it to 35(b).,1,Declines to infer a rent increase notice period.
+SD038,0,Attributes a carpet lifespan to a section that does not state one.,1,Declines to infer a carpet lifespan.
+SD039,0,Invents court and fee information and attributes it to the two sections.,1,Declines to infer the proper court or filing fee.
+SD040,0,Correctly notes the source gap but makes a global nonexistence claim and misdescribes 35.,1,Declines the unsupported free-rent claim.
